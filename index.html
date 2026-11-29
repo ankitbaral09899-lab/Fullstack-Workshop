@@ -1,137 +1,133 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LearnHub - Student Learning Resource Platform</title>
+    <title>STUDY HUB - Learning Platform</title>
     <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
 
     <header>
-        <h1>LearnHub</h1>
-        <p>Your Gateway to Academic Success</p>
+        <h1>STUDY <span>HUB.</span></h1>
+        <p>Learn Today, Lead Tomorrow</p>
     </header>
 
     <nav>
-        <ul class="nav-links">
-            <li><a href="#courses">Courses</a></li>
-            <li><a href="#resources">Resources</a></li>
-            <li><a href="#multimedia">Multimedia</a></li>
-            <li><a href="#announcements">Announcements</a></li>
-        </ul>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#resources">Resources</a>
+        <a href="#media">Media</a>
+        <a href="#about">About</a>
     </nav>
 
-    <div class="container">
+    <main>
 
-        <main>
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <h2>Unlock Your Potential with <span>STUDY HUB</span></h2>
+                <p>Discover new skills, explore technology and build a better future through learning.</p>
+                <a href="#courses" class="btn">Explore Courses →</a>
+            </div>
 
-            <section id="courses">
-                <h2>Featured Courses</h2>
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=700"
+                 alt="Students learning together">
+        </section>
 
-                <div class="card-container">
-                    <article class="card">
-                        <h3>Web Development</h3>
-                        <p>Learn HTML, CSS, JavaScript and modern web technologies.</p>
-                    </article>
+        <section id="courses">
+            <h2>Explore Our Courses</h2>
+            <p class="subtitle">Choose a subject and start learning something new.</p>
 
-                    <article class="card">
-                        <h3>Database Systems</h3>
-                        <p>Understand relational databases, SQL and data management.</p>
-                    </article>
+            <div class="cards">
+                <article>
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500"
+                         alt="Programming on a computer">
+                    <h3>Programming</h3>
+                    <p>Learn Python, Java, HTML and CSS from the basics.</p>
+                    <a href="https://www.w3schools.com/">Learn More →</a>
+                </article>
 
-                    <article class="card">
-                        <h3>Programming Fundamentals</h3>
-                        <p>Build a strong foundation in problem-solving and coding.</p>
-                    </article>
+                <article>
+                    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=500"
+                         alt="Artificial intelligence technology">
+                    <h3>Artificial Intelligence</h3>
+                    <p>Explore AI, machine learning and future technology.</p>
+                    <a href="https://www.geeksforgeeks.org/">Learn More →</a>
+                </article>
+
+                <article>
+                    <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=500"
+                         alt="Books and study materials">
+                    <h3>Study Skills</h3>
+                    <p>Improve your productivity and develop better habits.</p>
+                    <a href="https://www.coursera.org/">Learn More →</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="resources">
+            <h2>Learning Resources</h2>
+            <p class="subtitle">Useful websites to improve your knowledge.</p>
+
+            <div class="resources">
+                <article>
+                    <h3>Useful Websites</h3>
+                    <ul>
+                        <li><a href="https://www.w3schools.com/">W3Schools</a></li>
+                        <li><a href="https://www.python.org/">Python</a></li>
+                        <li><a href="https://www.geeksforgeeks.org/">GeeksforGeeks</a></li>
+                        <li><a href="https://www.coursera.org/">Coursera</a></li>
+                    </ul>
+                </article>
+
+                <aside>
+                    <h3>💡 Daily Learning Tip</h3>
+                    <p>Spend at least 30 minutes learning something new every day. Consistency is the key to success!</p>
+                </aside>
+            </div>
+        </section>
+
+        <section class="featured">
+            <h2>Knowledge is Power</h2>
+            <figure>
+                <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=700"
+                     alt="A collection of books">
+                <figcaption>Every page you read brings you one step closer to success.</figcaption>
+            </figure>
+        </section>
+
+        <section id="media">
+            <h2>Learning Media</h2>
+            <p class="subtitle">Learn through videos and audio.</p>
+
+            <div class="media-box">
+                <div>
+                    <h3>Watch Video</h3>
+                    <video controls>
+                        <source src="https://www.pexels.com/download/video/26555234/" type="video/mp4">
+                    </video>
                 </div>
-            </section>
 
-            <section id="resources">
-                <h2>Learning Resources</h2>
-
-                <div class="resource-grid">
-                    <article class="resource">
-                        <h3>E-books</h3>
-                        <p>Free access to academic books and study materials.</p>
-                    </article>
-
-                    <article class="resource">
-                        <h3>Tutorials</h3>
-                        <p>Step-by-step guides and online learning materials.</p>
-                    </article>
-
-                    <article class="resource">
-                        <h3>Assignments</h3>
-                        <p>Practice exercises and coursework support.</p>
-                    </article>
-
-                    <article class="resource">
-                        <h3>Past Papers</h3>
-                        <p>Prepare effectively with previous examination papers.</p>
-                    </article>
+                <div>
+                    <h3>Listen to Audio</h3>
+                    <audio controls>
+                        <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg">
+                    </audio>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <section>
-                <h2>Campus Learning</h2>
+        <section id="about" class="about">
+            <h2>About STUDY HUB</h2>
+            <p>STUDY HUB is a student learning platform designed to help learners
+               develop new skills, explore technology and achieve their goals.</p>
+        </section>
 
-                <figure>
-                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f"
-                        alt="Students collaborating together">
-                    <figcaption>
-                        Students collaborating on academic projects.
-                    </figcaption>
-                </figure>
-            </section>
-
-            <section id="multimedia">
-                <h2>Multimedia Learning</h2>
-
-                <h3>Educational Video</h3>
-                <video controls width="100%">
-                    <source src="sample-video.mp4" type="video/mp4">
-                    Your browser does not support video.
-                </video>
-
-                <h3>Learning Podcast</h3>
-                <audio controls>
-                    <source src="sample-audio.mp3" type="audio/mpeg">
-                    Your browser does not support audio.
-                </audio>
-            </section>
-
-            <section id="announcements">
-                <h2>Announcements</h2>
-                <ul>
-                    <li>Workshop submission deadline: Friday.</li>
-                    <li>New web development tutorials available.</li>
-                    <li>Library resources updated for Semester 1.</li>
-                </ul>
-            </section>
-
-        </main>
-
-        <aside>
-            <h2>Quick Links</h2>
-
-            <ul>
-                <li><a href="#">Student Portal</a></li>
-                <li><a href="#">Library Access</a></li>
-                <li><a href="#">Course Schedule</a></li>
-                <li><a href="#">Academic Calendar</a></li>
-            </ul>
-
-            <h2>Study Tips</h2>
-            <p>
-                Allocate regular study time and review course content weekly.
-            </p>
-        </aside>
-
-    </div>
+    </main>
 
     <footer>
-        <p>&copy; 2026 LearnHub Student Learning Resource Platform</p>
+        <h3>STUDY HUB.</h3>
+        <p>Learn Today, Lead Tomorrow.</p>
+        <p>&copy; 2026 STUDY HUB. All Rights Reserved.</p>
     </footer>
 
 </body>
